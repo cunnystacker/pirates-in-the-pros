@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T17:44:16+00:00",
+ "generated_at": "2026-11-29T18:08:08+00:00",
  "season": 2026,
  "players": [
   {
@@ -812,13 +812,13 @@
     {
      "date": "2021-02-12",
      "kind": "Assigned",
-     "desc": "LF Alec Burleson assigned to Cardinals Organization.",
+     "desc": "OF Alec Burleson assigned to Cardinals Organization.",
      "typeDesc": "Assigned"
     },
     {
      "date": "2021-02-12",
      "kind": "Assigned",
-     "desc": "OF Alec Burleson assigned to Cardinals Organization.",
+     "desc": "LF Alec Burleson assigned to Cardinals Organization.",
      "typeDesc": "Assigned"
     },
     {
@@ -835,20 +835,20 @@
     },
     {
      "date": "2021-05-17",
-     "kind": "Assigned",
-     "desc": "OF Alec Burleson assigned to Springfield Cardinals.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2021-05-17",
-     "kind": "Assigned",
-     "desc": "OF Alec Burleson assigned to Springfield Cardinals.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2021-05-17",
      "kind": "Promotion",
      "desc": "OF Alec Burleson assigned to Springfield Cardinals from Peoria Chiefs.",
+     "typeDesc": "Assigned"
+    },
+    {
+     "date": "2021-05-17",
+     "kind": "Assigned",
+     "desc": "OF Alec Burleson assigned to Springfield Cardinals.",
+     "typeDesc": "Assigned"
+    },
+    {
+     "date": "2021-05-17",
+     "kind": "Assigned",
+     "desc": "OF Alec Burleson assigned to Springfield Cardinals.",
      "typeDesc": "Assigned"
     },
     {
@@ -859,15 +859,15 @@
     },
     {
      "date": "2022-03-18",
-     "kind": "Other",
-     "desc": "OF Alec Burleson roster status changed by St. Louis Cardinals.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2022-03-18",
      "kind": "Assigned",
      "desc": "OF Alec Burleson assigned to St. Louis Cardinals.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2022-03-18",
+     "kind": "Other",
+     "desc": "OF Alec Burleson roster status changed by St. Louis Cardinals.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2022-09-07",
