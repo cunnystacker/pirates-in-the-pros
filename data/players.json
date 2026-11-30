@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T18:08:08+00:00",
+ "generated_at": "2026-11-30T22:50:40+00:00",
  "season": 2026,
  "players": [
   {
@@ -5858,15 +5858,15 @@
     },
     {
      "date": "2015-07-28",
-     "kind": "Trade/claim",
-     "desc": "Colorado Rockies traded SS Troy Tulowitzki and LaTroy Hawkins to Toronto Blue Jays for Jose Reyes, RHP Miguel Castro, RHP Jeff Hoffman and RHP Jesus Tinoco.",
-     "typeDesc": "Trade"
-    },
-    {
-     "date": "2015-07-28",
      "kind": "Assigned",
      "desc": "RHP Jeff Hoffman assigned to New Britain Rock Cats.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2015-07-28",
+     "kind": "Trade/claim",
+     "desc": "Colorado Rockies traded SS Troy Tulowitzki and LaTroy Hawkins to Toronto Blue Jays for Jose Reyes, RHP Miguel Castro, RHP Jeff Hoffman and RHP Jesus Tinoco.",
+     "typeDesc": "Trade"
     },
     {
      "date": "2016-02-11",
@@ -14278,15 +14278,15 @@
     },
     {
      "date": "2022-08-15",
-     "kind": "Activated",
-     "desc": "ACL Giants Orange activated LHP Carson Whisenhunt.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2022-08-15",
      "kind": "Assigned",
      "desc": "LHP Carson Whisenhunt assigned to ACL Giants Orange.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2022-08-15",
+     "kind": "Activated",
+     "desc": "ACL Giants Orange activated LHP Carson Whisenhunt.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2022-08-30",
@@ -14308,15 +14308,15 @@
     },
     {
      "date": "2023-04-26",
-     "kind": "Assigned",
-     "desc": "LHP Carson Whisenhunt assigned to San Jose Giants.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2023-04-26",
      "kind": "Activated",
      "desc": "Eugene Emeralds activated LHP Carson Whisenhunt.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2023-04-26",
+     "kind": "Assigned",
+     "desc": "LHP Carson Whisenhunt assigned to San Jose Giants.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2023-06-03",
@@ -20678,15 +20678,15 @@
     },
     {
      "date": "2025-02-26",
-     "kind": "Other",
-     "desc": "RHP Tyler Bradt roster status changed by St. Louis Cardinals.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2025-02-26",
      "kind": "Assigned",
      "desc": "RHP Tyler Bradt assigned to St. Louis Cardinals.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2025-02-26",
+     "kind": "Other",
+     "desc": "RHP Tyler Bradt roster status changed by St. Louis Cardinals.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2025-03-06",
