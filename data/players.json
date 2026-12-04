@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T11:56:50+00:00",
+ "generated_at": "2026-12-04T18:16:51+00:00",
  "season": 2026,
  "players": [
   {
@@ -16172,15 +16172,15 @@
     },
     {
      "date": "2026-01-10",
-     "kind": "Assigned",
-     "desc": "RHP Josh Grosz assigned to Hillsboro Hops.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2026-01-10",
      "kind": "Other",
      "desc": "RHP Josh Grosz roster status changed by Arizona Diamondbacks.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2026-01-10",
+     "kind": "Assigned",
+     "desc": "RHP Josh Grosz assigned to Hillsboro Hops.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2026-01-10",
@@ -21931,26 +21931,26 @@
     },
     {
      "date": "2025-04-05",
+     "kind": "Activated",
+     "desc": "West Virginia Mountaineers activated RHP Gavin Van Kempen.",
+     "typeDesc": "Status Change"
+    },
+    {
+     "date": "2025-04-05",
      "kind": "Assigned",
      "desc": "RHP Gavin Van Kempen assigned to West Virginia Mountaineers.",
      "typeDesc": "Assigned"
     },
     {
-     "date": "2025-04-05",
-     "kind": "Activated",
-     "desc": "West Virginia Mountaineers activated RHP Gavin Van Kempen.",
+     "date": "2025-06-14",
+     "kind": "Other",
+     "desc": "Brewster Whitecaps placed RHP Gavin Van Kempen on the temporarily inactive list.",
      "typeDesc": "Status Change"
     },
     {
      "date": "2025-06-14",
      "kind": "Activated",
      "desc": "Brewster Whitecaps activated RHP Gavin Van Kempen.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2025-06-14",
-     "kind": "Other",
-     "desc": "Brewster Whitecaps placed RHP Gavin Van Kempen on the temporarily inactive list.",
      "typeDesc": "Status Change"
     },
     {
