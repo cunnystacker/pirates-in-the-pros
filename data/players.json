@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:16:51+00:00",
+ "generated_at": "2026-12-05T18:20:38+00:00",
  "season": 2026,
  "players": [
   {
@@ -812,13 +812,13 @@
     {
      "date": "2021-02-12",
      "kind": "Assigned",
-     "desc": "OF Alec Burleson assigned to Cardinals Organization.",
+     "desc": "LF Alec Burleson assigned to Cardinals Organization.",
      "typeDesc": "Assigned"
     },
     {
      "date": "2021-02-12",
      "kind": "Assigned",
-     "desc": "LF Alec Burleson assigned to Cardinals Organization.",
+     "desc": "OF Alec Burleson assigned to Cardinals Organization.",
      "typeDesc": "Assigned"
     },
     {
@@ -835,14 +835,14 @@
     },
     {
      "date": "2021-05-17",
-     "kind": "Promotion",
-     "desc": "OF Alec Burleson assigned to Springfield Cardinals from Peoria Chiefs.",
+     "kind": "Assigned",
+     "desc": "OF Alec Burleson assigned to Springfield Cardinals.",
      "typeDesc": "Assigned"
     },
     {
      "date": "2021-05-17",
-     "kind": "Assigned",
-     "desc": "OF Alec Burleson assigned to Springfield Cardinals.",
+     "kind": "Promotion",
+     "desc": "OF Alec Burleson assigned to Springfield Cardinals from Peoria Chiefs.",
      "typeDesc": "Assigned"
     },
     {
@@ -859,15 +859,15 @@
     },
     {
      "date": "2022-03-18",
-     "kind": "Assigned",
-     "desc": "OF Alec Burleson assigned to St. Louis Cardinals.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2022-03-18",
      "kind": "Other",
      "desc": "OF Alec Burleson roster status changed by St. Louis Cardinals.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2022-03-18",
+     "kind": "Assigned",
+     "desc": "OF Alec Burleson assigned to St. Louis Cardinals.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2022-09-07",
