@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:20:38+00:00",
+ "generated_at": "2026-12-06T18:07:45+00:00",
  "season": 2026,
  "players": [
   {
@@ -14278,15 +14278,15 @@
     },
     {
      "date": "2022-08-15",
-     "kind": "Assigned",
-     "desc": "LHP Carson Whisenhunt assigned to ACL Giants Orange.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2022-08-15",
      "kind": "Activated",
      "desc": "ACL Giants Orange activated LHP Carson Whisenhunt.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2022-08-15",
+     "kind": "Assigned",
+     "desc": "LHP Carson Whisenhunt assigned to ACL Giants Orange.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2022-08-30",
@@ -14308,15 +14308,15 @@
     },
     {
      "date": "2023-04-26",
-     "kind": "Activated",
-     "desc": "Eugene Emeralds activated LHP Carson Whisenhunt.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2023-04-26",
      "kind": "Assigned",
      "desc": "LHP Carson Whisenhunt assigned to San Jose Giants.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2023-04-26",
+     "kind": "Activated",
+     "desc": "Eugene Emeralds activated LHP Carson Whisenhunt.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2023-06-03",
@@ -22371,15 +22371,15 @@
     },
     {
      "date": "2025-08-29",
-     "kind": "Signed",
-     "desc": "Minnesota Twins signed free agent RHP Jake Hunter to a minor league contract.",
-     "typeDesc": "Signed as Free Agent"
-    },
-    {
-     "date": "2025-08-29",
      "kind": "Assigned",
      "desc": "RHP Jake Hunter assigned to FCL Twins.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2025-08-29",
+     "kind": "Signed",
+     "desc": "Minnesota Twins signed free agent RHP Jake Hunter to a minor league contract.",
+     "typeDesc": "Signed as Free Agent"
     },
     {
      "date": "2026-03-27",
