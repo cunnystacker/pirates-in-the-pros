@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T18:07:45+00:00",
+ "generated_at": "2026-12-07T23:11:39+00:00",
  "season": 2026,
  "players": [
   {
@@ -5858,15 +5858,15 @@
     },
     {
      "date": "2015-07-28",
-     "kind": "Assigned",
-     "desc": "RHP Jeff Hoffman assigned to New Britain Rock Cats.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2015-07-28",
      "kind": "Trade/claim",
      "desc": "Colorado Rockies traded SS Troy Tulowitzki and LaTroy Hawkins to Toronto Blue Jays for Jose Reyes, RHP Miguel Castro, RHP Jeff Hoffman and RHP Jesus Tinoco.",
      "typeDesc": "Trade"
+    },
+    {
+     "date": "2015-07-28",
+     "kind": "Assigned",
+     "desc": "RHP Jeff Hoffman assigned to New Britain Rock Cats.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2016-02-11",
@@ -17558,15 +17558,15 @@
     },
     {
      "date": "2022-05-19",
-     "kind": "Activated",
-     "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2022-05-19",
      "kind": "Assigned",
      "desc": "C Ryan McCrystal assigned to Burlington Sock Puppets.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2022-05-19",
+     "kind": "Activated",
+     "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2022-05-20",
@@ -17594,15 +17594,15 @@
     },
     {
      "date": "2023-06-10",
-     "kind": "Assigned",
-     "desc": "C Ryan McCrystal assigned to Burlington Sock Puppets.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2023-06-10",
      "kind": "Activated",
      "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2023-06-10",
+     "kind": "Assigned",
+     "desc": "C Ryan McCrystal assigned to Burlington Sock Puppets.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2024-05-09",
@@ -17612,15 +17612,15 @@
     },
     {
      "date": "2024-06-11",
-     "kind": "Activated",
-     "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2024-06-11",
      "kind": "Assigned",
      "desc": "C Ryan McCrystal assigned to Burlington Sock Puppets.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2024-06-11",
+     "kind": "Activated",
+     "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2024-06-11",
@@ -20648,15 +20648,15 @@
     },
     {
      "date": "2023-04-18",
-     "kind": "Activated",
-     "desc": "East Carolina Pirates activated RHP Tyler Bradt.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2023-04-18",
      "kind": "Assigned",
      "desc": "RHP Tyler Bradt assigned to East Carolina Pirates.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2023-04-18",
+     "kind": "Activated",
+     "desc": "East Carolina Pirates activated RHP Tyler Bradt.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2023-07-17",
@@ -20678,15 +20678,15 @@
     },
     {
      "date": "2025-02-26",
-     "kind": "Assigned",
-     "desc": "RHP Tyler Bradt assigned to St. Louis Cardinals.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2025-02-26",
      "kind": "Other",
      "desc": "RHP Tyler Bradt roster status changed by St. Louis Cardinals.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2025-02-26",
+     "kind": "Assigned",
+     "desc": "RHP Tyler Bradt assigned to St. Louis Cardinals.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2025-03-06",
