@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:11:39+00:00",
+ "generated_at": "2026-12-08T21:31:25+00:00",
  "season": 2026,
  "players": [
   {
@@ -24072,15 +24072,15 @@
     },
     {
      "date": "2024-01-09",
-     "kind": "Assigned",
-     "desc": "RHP Carter Spivey assigned to ACL Guardians.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2024-01-09",
      "kind": "Signed",
      "desc": "Cleveland Guardians signed free agent RHP Carter Spivey to a minor league contract.",
      "typeDesc": "Signed as Free Agent"
+    },
+    {
+     "date": "2024-01-09",
+     "kind": "Assigned",
+     "desc": "RHP Carter Spivey assigned to ACL Guardians.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2024-04-02",
