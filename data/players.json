@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:31:25+00:00",
+ "generated_at": "2026-12-10T00:18:33+00:00",
  "season": 2026,
  "players": [
   {
@@ -9981,15 +9981,15 @@
     },
     {
      "date": "2022-03-19",
-     "kind": "Other",
-     "desc": "RHP Shawn Armstrong roster status changed by Miami Marlins.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2022-03-19",
      "kind": "Assigned",
      "desc": "RHP Shawn Armstrong assigned to Jacksonville Jumbo Shrimp.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2022-03-19",
+     "kind": "Other",
+     "desc": "RHP Shawn Armstrong roster status changed by Miami Marlins.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2022-04-07",
@@ -10017,15 +10017,15 @@
     },
     {
      "date": "2022-05-10",
-     "kind": "Signed",
-     "desc": "Tampa Bay Rays signed free agent RHP Shawn Armstrong to a minor league contract.",
-     "typeDesc": "Signed as Free Agent"
-    },
-    {
-     "date": "2022-05-10",
      "kind": "Assigned",
      "desc": "RHP Shawn Armstrong assigned to Durham Bulls.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2022-05-10",
+     "kind": "Signed",
+     "desc": "Tampa Bay Rays signed free agent RHP Shawn Armstrong to a minor league contract.",
+     "typeDesc": "Signed as Free Agent"
     },
     {
      "date": "2022-05-31",
@@ -10113,15 +10113,15 @@
     },
     {
      "date": "2025-12-21",
-     "kind": "Activated",
-     "desc": "Cleveland Guardians activated RHP Shawn Armstrong.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2025-12-21",
      "kind": "Signed",
      "desc": "Cleveland Guardians signed free agent RHP Shawn Armstrong.",
      "typeDesc": "Signed as Free Agent"
+    },
+    {
+     "date": "2025-12-21",
+     "kind": "Activated",
+     "desc": "Cleveland Guardians activated RHP Shawn Armstrong.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2026-04-26",
@@ -11170,13 +11170,13 @@
     {
      "date": "2022-07-01",
      "kind": "Assigned",
-     "desc": "3B Zach Agnos assigned to College Workout.",
+     "desc": "RHP Zach Agnos assigned to College Workout.",
      "typeDesc": "Assigned"
     },
     {
      "date": "2022-07-01",
      "kind": "Assigned",
-     "desc": "RHP Zach Agnos assigned to College Workout.",
+     "desc": "3B Zach Agnos assigned to College Workout.",
      "typeDesc": "Assigned"
     },
     {
