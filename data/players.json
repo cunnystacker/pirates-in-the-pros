@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T00:18:33+00:00",
+ "generated_at": "2026-12-11T02:50:37+00:00",
  "season": 2026,
  "players": [
   {
@@ -18902,15 +18902,15 @@
     },
     {
      "date": "2025-07-15",
-     "kind": "Assigned",
-     "desc": "2B Dixon Williams assigned to FCL Braves.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2025-07-15",
      "kind": "Signed",
      "desc": "Atlanta Braves signed 2B Dixon Williams.",
      "typeDesc": "Signed"
+    },
+    {
+     "date": "2025-07-15",
+     "kind": "Assigned",
+     "desc": "2B Dixon Williams assigned to FCL Braves.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2025-08-01",
@@ -21388,15 +21388,15 @@
     },
     {
      "date": "2025-04-02",
-     "kind": "Injured/Dev list",
-     "desc": "Modesto Nuts placed RHP Wyatt Lunsford-Shenkman on the 60-day injured list.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2025-04-02",
      "kind": "Assigned",
      "desc": "RHP Wyatt Lunsford-Shenkman assigned to Modesto Nuts.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2025-04-02",
+     "kind": "Injured/Dev list",
+     "desc": "Modesto Nuts placed RHP Wyatt Lunsford-Shenkman on the 60-day injured list.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2025-08-12",
@@ -21901,15 +21901,15 @@
    "transactions": [
     {
      "date": "2022-06-05",
-     "kind": "Assigned",
-     "desc": "RHP Gavin Van Kempen assigned to College Workout.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2022-06-05",
      "kind": "Activated",
      "desc": "College Workout activated RHP Gavin Van Kempen.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2022-06-05",
+     "kind": "Assigned",
+     "desc": "RHP Gavin Van Kempen assigned to College Workout.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2023-02-27",
@@ -21931,26 +21931,26 @@
     },
     {
      "date": "2025-04-05",
-     "kind": "Activated",
-     "desc": "West Virginia Mountaineers activated RHP Gavin Van Kempen.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2025-04-05",
      "kind": "Assigned",
      "desc": "RHP Gavin Van Kempen assigned to West Virginia Mountaineers.",
      "typeDesc": "Assigned"
     },
     {
-     "date": "2025-06-14",
-     "kind": "Other",
-     "desc": "Brewster Whitecaps placed RHP Gavin Van Kempen on the temporarily inactive list.",
+     "date": "2025-04-05",
+     "kind": "Activated",
+     "desc": "West Virginia Mountaineers activated RHP Gavin Van Kempen.",
      "typeDesc": "Status Change"
     },
     {
      "date": "2025-06-14",
      "kind": "Activated",
      "desc": "Brewster Whitecaps activated RHP Gavin Van Kempen.",
+     "typeDesc": "Status Change"
+    },
+    {
+     "date": "2025-06-14",
+     "kind": "Other",
+     "desc": "Brewster Whitecaps placed RHP Gavin Van Kempen on the temporarily inactive list.",
      "typeDesc": "Status Change"
     },
     {
