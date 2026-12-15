@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T01:17:10+00:00",
+ "generated_at": "2026-12-15T06:57:22+00:00",
  "season": 2026,
  "players": [
   {
@@ -5858,15 +5858,15 @@
     },
     {
      "date": "2015-07-28",
-     "kind": "Trade/claim",
-     "desc": "Colorado Rockies traded SS Troy Tulowitzki and LaTroy Hawkins to Toronto Blue Jays for Jose Reyes, RHP Miguel Castro, RHP Jeff Hoffman and RHP Jesus Tinoco.",
-     "typeDesc": "Trade"
-    },
-    {
-     "date": "2015-07-28",
      "kind": "Assigned",
      "desc": "RHP Jeff Hoffman assigned to New Britain Rock Cats.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2015-07-28",
+     "kind": "Trade/claim",
+     "desc": "Colorado Rockies traded SS Troy Tulowitzki and LaTroy Hawkins to Toronto Blue Jays for Jose Reyes, RHP Miguel Castro, RHP Jeff Hoffman and RHP Jesus Tinoco.",
+     "typeDesc": "Trade"
     },
     {
      "date": "2016-02-11",
@@ -6146,15 +6146,15 @@
     },
     {
      "date": "2023-02-27",
-     "kind": "Activated",
-     "desc": "St. Paul Saints activated RHP Jeff Hoffman.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2023-02-27",
      "kind": "Assigned",
      "desc": "RHP Jeff Hoffman assigned to St. Paul Saints.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2023-02-27",
+     "kind": "Activated",
+     "desc": "St. Paul Saints activated RHP Jeff Hoffman.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2023-03-05",
@@ -17553,12 +17553,6 @@
     {
      "date": "2022-05-19",
      "kind": "Assigned",
-     "desc": "C Ryan McCrystal assigned to Kingsport Axmen.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2022-05-19",
-     "kind": "Assigned",
      "desc": "C Ryan McCrystal assigned to Burlington Sock Puppets.",
      "typeDesc": "Assigned"
     },
@@ -17567,6 +17561,12 @@
      "kind": "Activated",
      "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2022-05-19",
+     "kind": "Assigned",
+     "desc": "C Ryan McCrystal assigned to Kingsport Axmen.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2022-05-20",
@@ -17582,27 +17582,27 @@
     },
     {
      "date": "2023-04-18",
-     "kind": "Assigned",
-     "desc": "C Ryan McCrystal assigned to East Carolina Pirates.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2023-04-18",
      "kind": "Activated",
      "desc": "East Carolina Pirates activated C Ryan McCrystal.",
      "typeDesc": "Status Change"
     },
     {
-     "date": "2023-06-10",
-     "kind": "Activated",
-     "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
-     "typeDesc": "Status Change"
+     "date": "2023-04-18",
+     "kind": "Assigned",
+     "desc": "C Ryan McCrystal assigned to East Carolina Pirates.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2023-06-10",
      "kind": "Assigned",
      "desc": "C Ryan McCrystal assigned to Burlington Sock Puppets.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2023-06-10",
+     "kind": "Activated",
+     "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2024-05-09",
@@ -17612,21 +17612,21 @@
     },
     {
      "date": "2024-06-11",
+     "kind": "Activated",
+     "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
+     "typeDesc": "Status Change"
+    },
+    {
+     "date": "2024-06-11",
+     "kind": "Activated",
+     "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
+     "typeDesc": "Status Change"
+    },
+    {
+     "date": "2024-06-11",
      "kind": "Assigned",
      "desc": "C Ryan McCrystal assigned to Burlington Sock Puppets.",
      "typeDesc": "Assigned"
-    },
-    {
-     "date": "2024-06-11",
-     "kind": "Activated",
-     "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2024-06-11",
-     "kind": "Activated",
-     "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
-     "typeDesc": "Status Change"
     },
     {
      "date": "2024-07-22",
@@ -24060,27 +24060,27 @@
     },
     {
      "date": "2023-04-18",
-     "kind": "Assigned",
-     "desc": "RHP Carter Spivey assigned to East Carolina Pirates.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2023-04-18",
      "kind": "Activated",
      "desc": "East Carolina Pirates activated RHP Carter Spivey.",
      "typeDesc": "Status Change"
     },
     {
-     "date": "2024-01-09",
-     "kind": "Signed",
-     "desc": "Cleveland Guardians signed free agent RHP Carter Spivey to a minor league contract.",
-     "typeDesc": "Signed as Free Agent"
+     "date": "2023-04-18",
+     "kind": "Assigned",
+     "desc": "RHP Carter Spivey assigned to East Carolina Pirates.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2024-01-09",
      "kind": "Assigned",
      "desc": "RHP Carter Spivey assigned to ACL Guardians.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2024-01-09",
+     "kind": "Signed",
+     "desc": "Cleveland Guardians signed free agent RHP Carter Spivey to a minor league contract.",
+     "typeDesc": "Signed as Free Agent"
     },
     {
      "date": "2024-04-02",
@@ -24145,13 +24145,13 @@
     {
      "date": "2025-06-12",
      "kind": "Injured/Dev list",
-     "desc": "Akron RubberDucks placed RHP Carter Spivey on the 7-day injured list. Right shoulder strain.",
+     "desc": "Akron RubberDucks placed RHP Carter Spivey on the 7-day injured list.",
      "typeDesc": "Status Change"
     },
     {
      "date": "2025-06-12",
      "kind": "Injured/Dev list",
-     "desc": "Akron RubberDucks placed RHP Carter Spivey on the 7-day injured list.",
+     "desc": "Akron RubberDucks placed RHP Carter Spivey on the 7-day injured list. Right shoulder strain.",
      "typeDesc": "Status Change"
     },
     {
@@ -25563,38 +25563,6 @@
    "typeDesc": "Acquired",
    "player": "Nate Nabholz",
    "slug": "nate-nabholz-701059"
-  },
-  {
-   "date": "2026-06-17",
-   "kind": "Call-up",
-   "desc": "San Francisco Giants recalled LHP Carson Whisenhunt from Sacramento River Cats.",
-   "typeDesc": "Recalled",
-   "player": "Carson Whisenhunt",
-   "slug": "carson-whisenhunt-687931"
-  },
-  {
-   "date": "2026-06-17",
-   "kind": "Injured/Dev list",
-   "desc": "Beloit Sky Carp transferred OF Jacob Jenkins-Cowart to the Development List.",
-   "typeDesc": "Status Change",
-   "player": "Jacob Jenkins-Cowart",
-   "slug": "jacob-jenkins-cowart-801881"
-  },
-  {
-   "date": "2026-06-17",
-   "kind": "Activated",
-   "desc": "College Workout activated LHP Ethan Norby.",
-   "typeDesc": "Status Change",
-   "player": "Ethan Norby",
-   "slug": "ethan-norby-825275"
-  },
-  {
-   "date": "2026-06-17",
-   "kind": "Assigned",
-   "desc": "LHP Ethan Norby assigned to College Workout.",
-   "typeDesc": "Assigned",
-   "player": "Ethan Norby",
-   "slug": "ethan-norby-825275"
   }
  ]
 }
