@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:30:26+00:00",
+ "generated_at": "2026-12-16T19:35:56+00:00",
  "season": 2026,
  "players": [
   {
@@ -21388,15 +21388,15 @@
     },
     {
      "date": "2025-04-02",
-     "kind": "Assigned",
-     "desc": "RHP Wyatt Lunsford-Shenkman assigned to Modesto Nuts.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2025-04-02",
      "kind": "Injured/Dev list",
      "desc": "Modesto Nuts placed RHP Wyatt Lunsford-Shenkman on the 60-day injured list.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2025-04-02",
+     "kind": "Assigned",
+     "desc": "RHP Wyatt Lunsford-Shenkman assigned to Modesto Nuts.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2025-08-12",
