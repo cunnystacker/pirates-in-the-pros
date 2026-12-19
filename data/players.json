@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:54:31+00:00",
+ "generated_at": "2026-12-19T15:07:54+00:00",
  "season": 2026,
  "players": [
   {
@@ -776,13 +776,13 @@
      "sabermetrics.wRaa": 19.7155,
      "sabermetrics.wRc": 99.0491,
      "sabermetrics.wRcPlus": 124.805,
-     "sabermetrics.rar": 31.3705,
-     "sabermetrics.war": 3.19396,
+     "sabermetrics.rar": 31.3448,
+     "sabermetrics.war": 3.19134,
      "sabermetrics.batting": 20.0178,
      "sabermetrics.fielding": 1.84814,
-     "sabermetrics.baseRunning": -0.602774,
+     "sabermetrics.baseRunning": -0.633606,
      "sabermetrics.positional": -11.681,
-     "sabermetrics.wLeague": 1.39408,
+     "sabermetrics.wLeague": 1.39923,
      "sabermetrics.replacement": 20.3942,
      "sabermetrics.spd": 3.28834,
      "sabermetrics.ubr": 0.0,
@@ -835,20 +835,20 @@
     },
     {
      "date": "2021-05-17",
+     "kind": "Assigned",
+     "desc": "OF Alec Burleson assigned to Springfield Cardinals.",
+     "typeDesc": "Assigned"
+    },
+    {
+     "date": "2021-05-17",
+     "kind": "Assigned",
+     "desc": "OF Alec Burleson assigned to Springfield Cardinals.",
+     "typeDesc": "Assigned"
+    },
+    {
+     "date": "2021-05-17",
      "kind": "Promotion",
      "desc": "OF Alec Burleson assigned to Springfield Cardinals from Peoria Chiefs.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2021-05-17",
-     "kind": "Assigned",
-     "desc": "OF Alec Burleson assigned to Springfield Cardinals.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2021-05-17",
-     "kind": "Assigned",
-     "desc": "OF Alec Burleson assigned to Springfield Cardinals.",
      "typeDesc": "Assigned"
     },
     {
@@ -859,15 +859,15 @@
     },
     {
      "date": "2022-03-18",
-     "kind": "Assigned",
-     "desc": "OF Alec Burleson assigned to St. Louis Cardinals.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2022-03-18",
      "kind": "Other",
      "desc": "OF Alec Burleson roster status changed by St. Louis Cardinals.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2022-03-18",
+     "kind": "Assigned",
+     "desc": "OF Alec Burleson assigned to St. Louis Cardinals.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2022-09-07",
@@ -12583,13 +12583,13 @@
      "sabermetrics.wRaa": -4.4827,
      "sabermetrics.wRc": 23.1064,
      "sabermetrics.wRcPlus": 81.5662,
-     "sabermetrics.rar": 1.86725,
-     "sabermetrics.war": 0.19011,
+     "sabermetrics.rar": 1.87149,
+     "sabermetrics.war": 0.19054,
      "sabermetrics.batting": -5.17341,
      "sabermetrics.fielding": 3.81575,
-     "sabermetrics.baseRunning": -0.214115,
+     "sabermetrics.baseRunning": -0.211661,
      "sabermetrics.positional": -4.13809,
-     "sabermetrics.wLeague": 0.484807,
+     "sabermetrics.wLeague": 0.486599,
      "sabermetrics.replacement": 7.0923,
      "sabermetrics.spd": 3.29475,
      "sabermetrics.ubr": 0.0,
@@ -14278,15 +14278,15 @@
     },
     {
      "date": "2022-08-15",
-     "kind": "Assigned",
-     "desc": "LHP Carson Whisenhunt assigned to ACL Giants Orange.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2022-08-15",
      "kind": "Activated",
      "desc": "ACL Giants Orange activated LHP Carson Whisenhunt.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2022-08-15",
+     "kind": "Assigned",
+     "desc": "LHP Carson Whisenhunt assigned to ACL Giants Orange.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2022-08-30",
@@ -18335,7 +18335,7 @@
    "type": "Hitter",
    "bats": "L",
    "throws": "R",
-   "age": 22,
+   "age": 23,
    "hometown": "Greenville, NC",
    "mlb_debut": null,
    "team": "Columbus Clingstones",
@@ -19503,15 +19503,15 @@
     },
     {
      "date": "2025-07-19",
-     "kind": "Assigned",
-     "desc": "RHP Ethan Young assigned to FCL Cardinals.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2025-07-19",
      "kind": "Signed",
      "desc": "St. Louis Cardinals signed RHP Ethan Young.",
      "typeDesc": "Signed"
+    },
+    {
+     "date": "2025-07-19",
+     "kind": "Assigned",
+     "desc": "RHP Ethan Young assigned to FCL Cardinals.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2025-08-04",
@@ -21802,15 +21802,15 @@
     },
     {
      "date": "2026-06-17",
-     "kind": "Activated",
-     "desc": "College Workout activated LHP Ethan Norby.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2026-06-17",
      "kind": "Assigned",
      "desc": "LHP Ethan Norby assigned to College Workout.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2026-06-17",
+     "kind": "Activated",
+     "desc": "College Workout activated LHP Ethan Norby.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2026-07-16",
