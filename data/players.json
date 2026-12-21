@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:24:15+00:00",
+ "generated_at": "2026-12-21T19:21:17+00:00",
  "season": 2026,
  "players": [
   {
@@ -6140,6 +6140,12 @@
     },
     {
      "date": "2023-02-27",
+     "kind": "Activated",
+     "desc": "St. Paul Saints activated RHP Jeff Hoffman.",
+     "typeDesc": "Status Change"
+    },
+    {
+     "date": "2023-02-27",
      "kind": "Signed",
      "desc": "Minnesota Twins signed free agent RHP Jeff Hoffman to a minor league contract.",
      "typeDesc": "Signed as Free Agent"
@@ -6149,12 +6155,6 @@
      "kind": "Assigned",
      "desc": "RHP Jeff Hoffman assigned to St. Paul Saints.",
      "typeDesc": "Assigned"
-    },
-    {
-     "date": "2023-02-27",
-     "kind": "Activated",
-     "desc": "St. Paul Saints activated RHP Jeff Hoffman.",
-     "typeDesc": "Status Change"
     },
     {
      "date": "2023-03-05",
@@ -17553,7 +17553,7 @@
     {
      "date": "2022-05-19",
      "kind": "Assigned",
-     "desc": "C Ryan McCrystal assigned to Burlington Sock Puppets.",
+     "desc": "C Ryan McCrystal assigned to Kingsport Axmen.",
      "typeDesc": "Assigned"
     },
     {
@@ -17565,7 +17565,7 @@
     {
      "date": "2022-05-19",
      "kind": "Assigned",
-     "desc": "C Ryan McCrystal assigned to Kingsport Axmen.",
+     "desc": "C Ryan McCrystal assigned to Burlington Sock Puppets.",
      "typeDesc": "Assigned"
     },
     {
@@ -17582,15 +17582,15 @@
     },
     {
      "date": "2023-04-18",
-     "kind": "Activated",
-     "desc": "East Carolina Pirates activated C Ryan McCrystal.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2023-04-18",
      "kind": "Assigned",
      "desc": "C Ryan McCrystal assigned to East Carolina Pirates.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2023-04-18",
+     "kind": "Activated",
+     "desc": "East Carolina Pirates activated C Ryan McCrystal.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2023-06-10",
@@ -17618,15 +17618,15 @@
     },
     {
      "date": "2024-06-11",
-     "kind": "Activated",
-     "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2024-06-11",
      "kind": "Assigned",
      "desc": "C Ryan McCrystal assigned to Burlington Sock Puppets.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2024-06-11",
+     "kind": "Activated",
+     "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2024-07-22",
@@ -25523,22 +25523,6 @@
    "typeDesc": "Optioned",
    "player": "Connor Norby",
    "slug": "connor-norby-681393"
-  },
-  {
-   "date": "2026-06-23",
-   "kind": "Promotion",
-   "desc": "1B Josh Moylan assigned to Somerset Patriots from Hudson Valley Renegades.",
-   "typeDesc": "Assigned",
-   "player": "Josh Moylan",
-   "slug": "josh-moylan-694742"
-  },
-  {
-   "date": "2026-06-23",
-   "kind": "Rehab",
-   "desc": "Springfield Cardinals sent RHP Tyler Bradt on a rehab assignment to FCL Cardinals.",
-   "typeDesc": "Assigned",
-   "player": "Tyler Bradt",
-   "slug": "tyler-bradt-802680"
   }
  ]
 }
