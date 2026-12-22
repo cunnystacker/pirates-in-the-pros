@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:21:17+00:00",
+ "generated_at": "2026-12-22T17:07:11+00:00",
  "season": 2026,
  "players": [
   {
@@ -9975,12 +9975,6 @@
     },
     {
      "date": "2022-03-19",
-     "kind": "Other",
-     "desc": "RHP Shawn Armstrong roster status changed by Miami Marlins.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2022-03-19",
      "kind": "Assigned",
      "desc": "RHP Shawn Armstrong assigned to Miami Marlins.",
      "typeDesc": "Assigned"
@@ -9990,6 +9984,12 @@
      "kind": "Assigned",
      "desc": "RHP Shawn Armstrong assigned to Jacksonville Jumbo Shrimp.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2022-03-19",
+     "kind": "Other",
+     "desc": "RHP Shawn Armstrong roster status changed by Miami Marlins.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2022-04-07",
@@ -23079,15 +23079,15 @@
     },
     {
      "date": "2026-05-19",
-     "kind": "Assigned",
-     "desc": "RHP Bradley Wilson assigned to Dunedin Blue Jays.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2026-05-19",
      "kind": "Signed",
      "desc": "Toronto Blue Jays signed free agent RHP Bradley Wilson to a minor league contract.",
      "typeDesc": "Signed as Free Agent"
+    },
+    {
+     "date": "2026-05-19",
+     "kind": "Assigned",
+     "desc": "RHP Bradley Wilson assigned to Dunedin Blue Jays.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2026-08-10",
