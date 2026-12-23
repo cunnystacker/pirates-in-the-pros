@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:07:11+00:00",
+ "generated_at": "2026-12-23T16:49:21+00:00",
  "season": 2026,
  "players": [
   {
@@ -24060,15 +24060,15 @@
     },
     {
      "date": "2023-04-18",
-     "kind": "Activated",
-     "desc": "East Carolina Pirates activated RHP Carter Spivey.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2023-04-18",
      "kind": "Assigned",
      "desc": "RHP Carter Spivey assigned to East Carolina Pirates.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2023-04-18",
+     "kind": "Activated",
+     "desc": "East Carolina Pirates activated RHP Carter Spivey.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2024-01-09",
@@ -24145,13 +24145,13 @@
     {
      "date": "2025-06-12",
      "kind": "Injured/Dev list",
-     "desc": "Akron RubberDucks placed RHP Carter Spivey on the 7-day injured list.",
+     "desc": "Akron RubberDucks placed RHP Carter Spivey on the 7-day injured list. Right shoulder strain.",
      "typeDesc": "Status Change"
     },
     {
      "date": "2025-06-12",
      "kind": "Injured/Dev list",
-     "desc": "Akron RubberDucks placed RHP Carter Spivey on the 7-day injured list. Right shoulder strain.",
+     "desc": "Akron RubberDucks placed RHP Carter Spivey on the 7-day injured list.",
      "typeDesc": "Status Change"
     },
     {
@@ -24664,15 +24664,15 @@
     },
     {
      "date": "2025-11-06",
-     "kind": "Activated",
-     "desc": "Akron RubberDucks activated RHP Trey Benton from the full-season injured list.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2025-11-06",
      "kind": "Free agent",
      "desc": "RHP Trey Benton elected free agency.",
      "typeDesc": "Declared Free Agency"
+    },
+    {
+     "date": "2025-11-06",
+     "kind": "Activated",
+     "desc": "Akron RubberDucks activated RHP Trey Benton from the full-season injured list.",
+     "typeDesc": "Status Change"
     }
    ],
    "source": "MLB Stats API",
@@ -25507,22 +25507,6 @@
    "typeDesc": "Assigned",
    "player": "Tyler Bradt",
    "slug": "tyler-bradt-802680"
-  },
-  {
-   "date": "2026-06-25",
-   "kind": "Activated",
-   "desc": "Jacksonville Jumbo Shrimp activated 1B Connor Norby.",
-   "typeDesc": "Status Change",
-   "player": "Connor Norby",
-   "slug": "connor-norby-681393"
-  },
-  {
-   "date": "2026-06-25",
-   "kind": "Optioned",
-   "desc": "Miami Marlins optioned 1B Connor Norby to Jacksonville Jumbo Shrimp.",
-   "typeDesc": "Optioned",
-   "player": "Connor Norby",
-   "slug": "connor-norby-681393"
   }
  ]
 }
