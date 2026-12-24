@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:49:21+00:00",
+ "generated_at": "2026-12-24T16:45:05+00:00",
  "season": 2026,
  "players": [
   {
@@ -17690,7 +17690,7 @@
    "type": "Hitter",
    "bats": "L",
    "throws": "R",
-   "age": 23,
+   "age": 24,
    "hometown": "Greensboro, NC",
    "mlb_debut": null,
    "team": "Beloit Sky Carp",
@@ -21901,15 +21901,15 @@
    "transactions": [
     {
      "date": "2022-06-05",
-     "kind": "Assigned",
-     "desc": "RHP Gavin Van Kempen assigned to College Workout.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2022-06-05",
      "kind": "Activated",
      "desc": "College Workout activated RHP Gavin Van Kempen.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2022-06-05",
+     "kind": "Assigned",
+     "desc": "RHP Gavin Van Kempen assigned to College Workout.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2023-02-27",
@@ -25499,14 +25499,6 @@
    "typeDesc": "Assigned",
    "player": "Jake Hunter",
    "slug": "jake-hunter-804113"
-  },
-  {
-   "date": "2026-06-26",
-   "kind": "Rehab",
-   "desc": "Springfield Cardinals sent RHP Tyler Bradt on a rehab assignment to Palm Beach Cardinals.",
-   "typeDesc": "Assigned",
-   "player": "Tyler Bradt",
-   "slug": "tyler-bradt-802680"
   }
  ]
 }
