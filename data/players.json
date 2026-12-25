@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:45:05+00:00",
+ "generated_at": "2026-12-25T16:47:01+00:00",
  "season": 2026,
  "players": [
   {
@@ -25491,14 +25491,6 @@
    "typeDesc": "Status Change",
    "player": "Tyler Bradt",
    "slug": "tyler-bradt-802680"
-  },
-  {
-   "date": "2026-06-27",
-   "kind": "Rehab",
-   "desc": "Fort Myers Mighty Mussels sent RHP Jake Hunter on a rehab assignment to FCL Twins.",
-   "typeDesc": "Assigned",
-   "player": "Jake Hunter",
-   "slug": "jake-hunter-804113"
   }
  ]
 }
