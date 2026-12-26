@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:47:01+00:00",
+ "generated_at": "2026-12-26T15:50:02+00:00",
  "season": 2026,
  "players": [
   {
@@ -841,14 +841,14 @@
     },
     {
      "date": "2021-05-17",
-     "kind": "Assigned",
-     "desc": "OF Alec Burleson assigned to Springfield Cardinals.",
+     "kind": "Promotion",
+     "desc": "OF Alec Burleson assigned to Springfield Cardinals from Peoria Chiefs.",
      "typeDesc": "Assigned"
     },
     {
      "date": "2021-05-17",
-     "kind": "Promotion",
-     "desc": "OF Alec Burleson assigned to Springfield Cardinals from Peoria Chiefs.",
+     "kind": "Assigned",
+     "desc": "OF Alec Burleson assigned to Springfield Cardinals.",
      "typeDesc": "Assigned"
     },
     {
@@ -14278,15 +14278,15 @@
     },
     {
      "date": "2022-08-15",
-     "kind": "Activated",
-     "desc": "ACL Giants Orange activated LHP Carson Whisenhunt.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2022-08-15",
      "kind": "Assigned",
      "desc": "LHP Carson Whisenhunt assigned to ACL Giants Orange.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2022-08-15",
+     "kind": "Activated",
+     "desc": "ACL Giants Orange activated LHP Carson Whisenhunt.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2022-08-30",
@@ -14440,15 +14440,15 @@
     },
     {
      "date": "2026-03-05",
-     "kind": "Assigned",
-     "desc": "LHP Carson Whisenhunt assigned to San Francisco Giants Prospects.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2026-03-05",
      "kind": "Activated",
      "desc": "San Francisco Giants Prospects activated LHP Carson Whisenhunt.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2026-03-05",
+     "kind": "Assigned",
+     "desc": "LHP Carson Whisenhunt assigned to San Francisco Giants Prospects.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2026-03-18",
@@ -19503,15 +19503,15 @@
     },
     {
      "date": "2025-07-19",
-     "kind": "Signed",
-     "desc": "St. Louis Cardinals signed RHP Ethan Young.",
-     "typeDesc": "Signed"
-    },
-    {
-     "date": "2025-07-19",
      "kind": "Assigned",
      "desc": "RHP Ethan Young assigned to FCL Cardinals.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2025-07-19",
+     "kind": "Signed",
+     "desc": "St. Louis Cardinals signed RHP Ethan Young.",
+     "typeDesc": "Signed"
     },
     {
      "date": "2025-08-04",
@@ -20648,15 +20648,15 @@
     },
     {
      "date": "2023-04-18",
-     "kind": "Assigned",
-     "desc": "RHP Tyler Bradt assigned to East Carolina Pirates.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2023-04-18",
      "kind": "Activated",
      "desc": "East Carolina Pirates activated RHP Tyler Bradt.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2023-04-18",
+     "kind": "Assigned",
+     "desc": "RHP Tyler Bradt assigned to East Carolina Pirates.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2023-07-17",
@@ -20708,15 +20708,15 @@
     },
     {
      "date": "2026-02-21",
-     "kind": "Other",
-     "desc": "RHP Tyler Bradt roster status changed by St. Louis Cardinals.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2026-02-21",
      "kind": "Assigned",
      "desc": "RHP Tyler Bradt assigned to St. Louis Cardinals.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2026-02-21",
+     "kind": "Other",
+     "desc": "RHP Tyler Bradt roster status changed by St. Louis Cardinals.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2026-03-05",
@@ -21802,15 +21802,15 @@
     },
     {
      "date": "2026-06-17",
-     "kind": "Assigned",
-     "desc": "LHP Ethan Norby assigned to College Workout.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2026-06-17",
      "kind": "Activated",
      "desc": "College Workout activated LHP Ethan Norby.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2026-06-17",
+     "kind": "Assigned",
+     "desc": "LHP Ethan Norby assigned to College Workout.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2026-07-16",
@@ -22371,15 +22371,15 @@
     },
     {
      "date": "2025-08-29",
-     "kind": "Signed",
-     "desc": "Minnesota Twins signed free agent RHP Jake Hunter to a minor league contract.",
-     "typeDesc": "Signed as Free Agent"
-    },
-    {
-     "date": "2025-08-29",
      "kind": "Assigned",
      "desc": "RHP Jake Hunter assigned to FCL Twins.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2025-08-29",
+     "kind": "Signed",
+     "desc": "Minnesota Twins signed free agent RHP Jake Hunter to a minor league contract.",
+     "typeDesc": "Signed as Free Agent"
     },
     {
      "date": "2026-03-27",
