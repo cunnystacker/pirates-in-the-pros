@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T15:50:02+00:00",
+ "generated_at": "2026-12-27T16:29:55+00:00",
  "season": 2026,
  "players": [
   {
@@ -5858,15 +5858,15 @@
     },
     {
      "date": "2015-07-28",
-     "kind": "Assigned",
-     "desc": "RHP Jeff Hoffman assigned to New Britain Rock Cats.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2015-07-28",
      "kind": "Trade/claim",
      "desc": "Colorado Rockies traded SS Troy Tulowitzki and LaTroy Hawkins to Toronto Blue Jays for Jose Reyes, RHP Miguel Castro, RHP Jeff Hoffman and RHP Jesus Tinoco.",
      "typeDesc": "Trade"
+    },
+    {
+     "date": "2015-07-28",
+     "kind": "Assigned",
+     "desc": "RHP Jeff Hoffman assigned to New Britain Rock Cats.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2016-02-11",
@@ -6146,15 +6146,15 @@
     },
     {
      "date": "2023-02-27",
-     "kind": "Signed",
-     "desc": "Minnesota Twins signed free agent RHP Jeff Hoffman to a minor league contract.",
-     "typeDesc": "Signed as Free Agent"
-    },
-    {
-     "date": "2023-02-27",
      "kind": "Assigned",
      "desc": "RHP Jeff Hoffman assigned to St. Paul Saints.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2023-02-27",
+     "kind": "Signed",
+     "desc": "Minnesota Twins signed free agent RHP Jeff Hoffman to a minor league contract.",
+     "typeDesc": "Signed as Free Agent"
     },
     {
      "date": "2023-03-05",
