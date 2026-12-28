@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:29:55+00:00",
+ "generated_at": "2026-12-28T20:16:00+00:00",
  "season": 2026,
  "players": [
   {
@@ -17552,12 +17552,6 @@
     },
     {
      "date": "2022-05-19",
-     "kind": "Assigned",
-     "desc": "C Ryan McCrystal assigned to Kingsport Axmen.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2022-05-19",
      "kind": "Activated",
      "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
      "typeDesc": "Status Change"
@@ -17566,6 +17560,12 @@
      "date": "2022-05-19",
      "kind": "Assigned",
      "desc": "C Ryan McCrystal assigned to Burlington Sock Puppets.",
+     "typeDesc": "Assigned"
+    },
+    {
+     "date": "2022-05-19",
+     "kind": "Assigned",
+     "desc": "C Ryan McCrystal assigned to Kingsport Axmen.",
      "typeDesc": "Assigned"
     },
     {
@@ -17594,15 +17594,15 @@
     },
     {
      "date": "2023-06-10",
-     "kind": "Assigned",
-     "desc": "C Ryan McCrystal assigned to Burlington Sock Puppets.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2023-06-10",
      "kind": "Activated",
      "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2023-06-10",
+     "kind": "Assigned",
+     "desc": "C Ryan McCrystal assigned to Burlington Sock Puppets.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2024-05-09",
@@ -17612,15 +17612,15 @@
     },
     {
      "date": "2024-06-11",
-     "kind": "Activated",
-     "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2024-06-11",
      "kind": "Assigned",
      "desc": "C Ryan McCrystal assigned to Burlington Sock Puppets.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2024-06-11",
+     "kind": "Activated",
+     "desc": "Burlington Sock Puppets activated C Ryan McCrystal.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2024-06-11",
@@ -25467,30 +25467,6 @@
    "typeDesc": "Status Change",
    "player": "Josh Grosz",
    "slug": "josh-grosz-701056"
-  },
-  {
-   "date": "2026-06-30",
-   "kind": "Reassigned down",
-   "desc": "C Ryan McCrystal assigned to Dayton Dragons from Chattanooga Lookouts.",
-   "typeDesc": "Assigned",
-   "player": "Ryan McCrystal",
-   "slug": "ryan-mccrystal-701734"
-  },
-  {
-   "date": "2026-06-30",
-   "kind": "Activated",
-   "desc": "Beloit Sky Carp activated OF Jacob Jenkins-Cowart from the Development List.",
-   "typeDesc": "Status Change",
-   "player": "Jacob Jenkins-Cowart",
-   "slug": "jacob-jenkins-cowart-801881"
-  },
-  {
-   "date": "2026-06-30",
-   "kind": "Activated",
-   "desc": "Springfield Cardinals activated RHP Tyler Bradt from the 7-day injured list.",
-   "typeDesc": "Status Change",
-   "player": "Tyler Bradt",
-   "slug": "tyler-bradt-802680"
   }
  ]
 }
