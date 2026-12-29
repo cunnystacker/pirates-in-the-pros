@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:16:00+00:00",
+ "generated_at": "2026-12-29T17:29:09+00:00",
  "season": 2026,
  "players": [
   {
@@ -9927,15 +9927,15 @@
     },
     {
      "date": "2021-07-30",
-     "kind": "Assigned",
-     "desc": "RHP Shawn Armstrong assigned to Durham Bulls.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2021-07-30",
      "kind": "Trade/claim",
      "desc": "Baltimore Orioles traded RHP Shawn Armstrong to Tampa Bay Rays for cash.",
      "typeDesc": "Trade"
+    },
+    {
+     "date": "2021-07-30",
+     "kind": "Assigned",
+     "desc": "RHP Shawn Armstrong assigned to Durham Bulls.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2021-07-31",
@@ -9981,15 +9981,15 @@
     },
     {
      "date": "2022-03-19",
-     "kind": "Assigned",
-     "desc": "RHP Shawn Armstrong assigned to Jacksonville Jumbo Shrimp.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2022-03-19",
      "kind": "Other",
      "desc": "RHP Shawn Armstrong roster status changed by Miami Marlins.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2022-03-19",
+     "kind": "Assigned",
+     "desc": "RHP Shawn Armstrong assigned to Jacksonville Jumbo Shrimp.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2022-04-07",
@@ -10017,15 +10017,15 @@
     },
     {
      "date": "2022-05-10",
-     "kind": "Assigned",
-     "desc": "RHP Shawn Armstrong assigned to Durham Bulls.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2022-05-10",
      "kind": "Signed",
      "desc": "Tampa Bay Rays signed free agent RHP Shawn Armstrong to a minor league contract.",
      "typeDesc": "Signed as Free Agent"
+    },
+    {
+     "date": "2022-05-10",
+     "kind": "Assigned",
+     "desc": "RHP Shawn Armstrong assigned to Durham Bulls.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2022-05-31",
@@ -10113,15 +10113,15 @@
     },
     {
      "date": "2025-12-21",
-     "kind": "Signed",
-     "desc": "Cleveland Guardians signed free agent RHP Shawn Armstrong.",
-     "typeDesc": "Signed as Free Agent"
-    },
-    {
-     "date": "2025-12-21",
      "kind": "Activated",
      "desc": "Cleveland Guardians activated RHP Shawn Armstrong.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2025-12-21",
+     "kind": "Signed",
+     "desc": "Cleveland Guardians signed free agent RHP Shawn Armstrong.",
+     "typeDesc": "Signed as Free Agent"
     },
     {
      "date": "2026-04-26",
@@ -18269,15 +18269,15 @@
     },
     {
      "date": "2024-08-02",
-     "kind": "Activated",
-     "desc": "Jupiter Hammerheads activated OF Jacob Jenkins-Cowart.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2024-08-02",
      "kind": "Assigned",
      "desc": "OF Jacob Jenkins-Cowart assigned to Jupiter Hammerheads.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2024-08-02",
+     "kind": "Activated",
+     "desc": "Jupiter Hammerheads activated OF Jacob Jenkins-Cowart.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2025-02-26",
@@ -21388,15 +21388,15 @@
     },
     {
      "date": "2025-04-02",
-     "kind": "Injured/Dev list",
-     "desc": "Modesto Nuts placed RHP Wyatt Lunsford-Shenkman on the 60-day injured list.",
-     "typeDesc": "Status Change"
-    },
-    {
-     "date": "2025-04-02",
      "kind": "Assigned",
      "desc": "RHP Wyatt Lunsford-Shenkman assigned to Modesto Nuts.",
      "typeDesc": "Assigned"
+    },
+    {
+     "date": "2025-04-02",
+     "kind": "Injured/Dev list",
+     "desc": "Modesto Nuts placed RHP Wyatt Lunsford-Shenkman on the 60-day injured list.",
+     "typeDesc": "Status Change"
     },
     {
      "date": "2025-08-12",
