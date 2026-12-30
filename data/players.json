@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:29:09+00:00",
+ "generated_at": "2026-12-30T21:03:58+00:00",
  "season": 2026,
  "players": [
   {
@@ -18938,14 +18938,14 @@
     },
     {
      "date": "2026-03-31",
-     "kind": "Injured/Dev list",
-     "desc": "Rome Emperors placed 2B Dixon Williams on the 7-day injured list.",
+     "kind": "Activated",
+     "desc": "Rome Emperors activated 2B Dixon Williams.",
      "typeDesc": "Status Change"
     },
     {
      "date": "2026-03-31",
-     "kind": "Activated",
-     "desc": "Rome Emperors activated 2B Dixon Williams.",
+     "kind": "Injured/Dev list",
+     "desc": "Rome Emperors placed 2B Dixon Williams on the 7-day injured list.",
      "typeDesc": "Status Change"
     },
     {
@@ -21931,15 +21931,15 @@
     },
     {
      "date": "2025-04-05",
-     "kind": "Assigned",
-     "desc": "RHP Gavin Van Kempen assigned to West Virginia Mountaineers.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2025-04-05",
      "kind": "Activated",
      "desc": "West Virginia Mountaineers activated RHP Gavin Van Kempen.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2025-04-05",
+     "kind": "Assigned",
+     "desc": "RHP Gavin Van Kempen assigned to West Virginia Mountaineers.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2025-06-14",
@@ -24072,15 +24072,15 @@
     },
     {
      "date": "2024-01-09",
-     "kind": "Assigned",
-     "desc": "RHP Carter Spivey assigned to ACL Guardians.",
-     "typeDesc": "Assigned"
-    },
-    {
-     "date": "2024-01-09",
      "kind": "Signed",
      "desc": "Cleveland Guardians signed free agent RHP Carter Spivey to a minor league contract.",
      "typeDesc": "Signed as Free Agent"
+    },
+    {
+     "date": "2024-01-09",
+     "kind": "Assigned",
+     "desc": "RHP Carter Spivey assigned to ACL Guardians.",
+     "typeDesc": "Assigned"
     },
     {
      "date": "2024-04-02",
@@ -24145,13 +24145,13 @@
     {
      "date": "2025-06-12",
      "kind": "Injured/Dev list",
-     "desc": "Akron RubberDucks placed RHP Carter Spivey on the 7-day injured list. Right shoulder strain.",
+     "desc": "Akron RubberDucks placed RHP Carter Spivey on the 7-day injured list.",
      "typeDesc": "Status Change"
     },
     {
      "date": "2025-06-12",
      "kind": "Injured/Dev list",
-     "desc": "Akron RubberDucks placed RHP Carter Spivey on the 7-day injured list.",
+     "desc": "Akron RubberDucks placed RHP Carter Spivey on the 7-day injured list. Right shoulder strain.",
      "typeDesc": "Status Change"
     },
     {
@@ -24664,15 +24664,15 @@
     },
     {
      "date": "2025-11-06",
-     "kind": "Free agent",
-     "desc": "RHP Trey Benton elected free agency.",
-     "typeDesc": "Declared Free Agency"
-    },
-    {
-     "date": "2025-11-06",
      "kind": "Activated",
      "desc": "Akron RubberDucks activated RHP Trey Benton from the full-season injured list.",
      "typeDesc": "Status Change"
+    },
+    {
+     "date": "2025-11-06",
+     "kind": "Free agent",
+     "desc": "RHP Trey Benton elected free agency.",
+     "typeDesc": "Declared Free Agency"
     }
    ],
    "source": "MLB Stats API",
